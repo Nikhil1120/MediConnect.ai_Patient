@@ -1,0 +1,43 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js and frontend build output
+node_modules/
+dist/
+
+# Logs and test output
+*.log
+coverage/
+.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# React
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Uploaded documents
+backend/uploads/
