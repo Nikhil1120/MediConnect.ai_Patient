@@ -3,7 +3,7 @@ from fastapi import APIRouter
 router = APIRouter()
 
 
-@router.get("/")
+@router.get("api/home")
 def home():
     return {
         "message": "Welcome to MediConnect AI"
