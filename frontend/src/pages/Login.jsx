@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { Eye, EyeOff, ArrowRight, Mail, Lock } from "lucide-react";
 
-import AuthLayout from "../components/layout/AuthLayout";
+import AuthLayout from "../components/Layout/Authlayout";
 import Button from "../components/common/Button";
 import Input from "../components/common/Input";
 

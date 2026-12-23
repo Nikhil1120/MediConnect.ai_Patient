@@ -1,10 +1,9 @@
-
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { ArrowRight } from "lucide-react";
 
-import AuthLayout from "../components/layout/AuthLayout";
+import AuthLayout from "../components/Layout/Authlayout.jsx";
 import Button from "../components/common/Button";
 import Input from "../components/common/Input";
 

@@ -31,8 +31,8 @@ import {
     createConversation,
 } from "../services/chatService";
 
-import Sidebar from "../components/layout/Sidebar";
-import Navbar from "../components/layout/Navbar";
+import Sidebar from "../components/Layout/Sidebar";
+import Navbar from "../components/Layout/Navbar";
 
 function Dashboard() {
     const navigate = useNavigate();
