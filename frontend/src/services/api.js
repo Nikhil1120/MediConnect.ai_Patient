@@ -1,17 +1,7 @@
 import axios from "axios";
 
-const configuredApiUrl = import.meta.env.VITE_API_URL;
-const isLocalApiUrl = /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?(?:\/|$)/i.test(
-    configuredApiUrl || "",
-);
-const apiBaseUrl = import.meta.env.DEV
-    ? configuredApiUrl || "http://127.0.0.1:8000"
-    : isLocalApiUrl
-      ? ""
-      : configuredApiUrl || "";
-
 const api = axios.create({
-    baseURL: apiBaseUrl,
+    baseURL: import.meta.env.VITE_API_URL || "http://127.0.0.1:8000",
     headers: {
         "Content-Type": "application/json",
     },
